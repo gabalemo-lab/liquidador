@@ -1,0 +1,755 @@
+{
+  "actualizado": "2026-12-08",
+  "notas": "Escalas vigentes a diciembre 2026. Este archivo es el que lee el liquidador cuando apretas 'Buscar actualizaciones'. Solo contiene escalas (datos públicos): nunca datos de personas.",
+  "escalas": [
+    {
+      "id": "servicios-rapidos-2026-12",
+      "convenio": "servicios rapidos",
+      "periodo": "2026-12",
+      "fuente": {
+        "tipo": "escala sindical (Pasteleros)",
+        "url": "https://pasteleros.org/escalas",
+        "publicado": "2026-11-20",
+        "homologada": true,
+        "nota": "Escala nov-2026 (acuerdo 20/11/2026). La NR 2,2% se liquidó en noviembre; diciembre repite básico."
+      },
+      "categorias": [
+        {
+          "nro": 1,
+          "categoria": "1 - Maestro Pastelero",
+          "basico": 2001233,
+          "valor_hora": 10532.81,
+          "nr": 0
+        },
+        {
+          "nro": 2,
+          "categoria": "2 - Oficial Pastelero",
+          "basico": 1609294,
+          "valor_hora": 8469.97,
+          "nr": 0
+        },
+        {
+          "nro": 3,
+          "categoria": "3 - Ayudante Pastelero",
+          "basico": 1283991,
+          "valor_hora": 6757.85,
+          "nr": 0
+        },
+        {
+          "nro": 4,
+          "categoria": "4 - Postrero",
+          "basico": 1390172,
+          "valor_hora": 7316.69,
+          "nr": 0
+        },
+        {
+          "nro": 5,
+          "categoria": "5 - Maestro Facturero",
+          "basico": 1609294,
+          "valor_hora": 8469.97,
+          "nr": 0
+        },
+        {
+          "nro": 6,
+          "categoria": "6 - Maestro Heladero",
+          "basico": 2001233,
+          "valor_hora": 10532.81,
+          "nr": 0
+        },
+        {
+          "nro": 7,
+          "categoria": "7 - Maestro Pizzero",
+          "basico": 2001233,
+          "valor_hora": 10532.81,
+          "nr": 0
+        },
+        {
+          "nro": 8,
+          "categoria": "8 - Rotisero Fiambrero",
+          "basico": 1609294,
+          "valor_hora": 8469.97,
+          "nr": 0
+        },
+        {
+          "nro": 9,
+          "categoria": "9 - Empanadero",
+          "basico": 1337237,
+          "valor_hora": 7038.09,
+          "nr": 0
+        },
+        {
+          "nro": 10,
+          "categoria": "10 - Sandwichero",
+          "basico": 1338361,
+          "valor_hora": 7044.01,
+          "nr": 0
+        },
+        {
+          "nro": 11,
+          "categoria": "11 - Cocinero",
+          "basico": 2001233,
+          "valor_hora": 10532.81,
+          "nr": 0
+        },
+        {
+          "nro": 12,
+          "categoria": "12 - Minutero",
+          "basico": 1408060,
+          "valor_hora": 7410.84,
+          "nr": 0
+        },
+        {
+          "nro": 13,
+          "categoria": "13 - Parrillero",
+          "basico": 1408060,
+          "valor_hora": 7410.84,
+          "nr": 0
+        },
+        {
+          "nro": 14,
+          "categoria": "14 - Dependiente de Salón",
+          "basico": 1706632,
+          "valor_hora": 8982.27,
+          "nr": 0
+        },
+        {
+          "nro": 15,
+          "categoria": "15 - Dependiente de Mostrador",
+          "basico": 1338361,
+          "valor_hora": 7044.01,
+          "nr": 0
+        },
+        {
+          "nro": 16,
+          "categoria": "16 - Cajero",
+          "basico": 1390172,
+          "valor_hora": 7316.69,
+          "nr": 0
+        },
+        {
+          "nro": 17,
+          "categoria": "17 - Lavacopas",
+          "basico": 1249617,
+          "valor_hora": 6576.93,
+          "nr": 0
+        },
+        {
+          "nro": 18,
+          "categoria": "18 - Dependiente de Helados",
+          "basico": 1283991,
+          "valor_hora": 6757.85,
+          "nr": 0
+        },
+        {
+          "nro": 19,
+          "categoria": "19 - Cafetero",
+          "basico": 1283991,
+          "valor_hora": 6757.85,
+          "nr": 0
+        },
+        {
+          "nro": 20,
+          "categoria": "20 - Sereno",
+          "basico": 1249617,
+          "valor_hora": 6576.93,
+          "nr": 0
+        },
+        {
+          "nro": 21,
+          "categoria": "21 - Peón Limpieza / Carga y Descarga",
+          "basico": 1249617,
+          "valor_hora": 6576.93,
+          "nr": 0
+        },
+        {
+          "nro": 22,
+          "categoria": "22 - Empleado Administrativo",
+          "basico": 1338361,
+          "valor_hora": 7044.01,
+          "nr": 0
+        },
+        {
+          "nro": 23,
+          "categoria": "23 - Auxiliar Administrativo (cadete)",
+          "basico": 1283991,
+          "valor_hora": 6757.85,
+          "nr": 0
+        },
+        {
+          "nro": 24,
+          "categoria": "24 - Oficial de Mantenimiento",
+          "basico": 1408060,
+          "valor_hora": 7410.84,
+          "nr": 0
+        },
+        {
+          "nro": 25,
+          "categoria": "25 - Ayudante de Mantenimiento",
+          "basico": 1337237,
+          "valor_hora": 7038.09,
+          "nr": 0
+        },
+        {
+          "nro": 26,
+          "categoria": "26 - Encargado",
+          "basico": 1784492,
+          "valor_hora": 9392.06,
+          "nr": 0
+        },
+        {
+          "nro": 27,
+          "categoria": "27 - Aprendiz menor de 18 años",
+          "basico": 1070813,
+          "valor_hora": 5635.86,
+          "nr": 0
+        },
+        {
+          "nro": 28,
+          "categoria": "28 - Empleado Principiante",
+          "basico": 1190440,
+          "valor_hora": 6265.47,
+          "nr": 0
+        },
+        {
+          "nro": 29,
+          "categoria": "29 - Empleado A",
+          "basico": 1262292,
+          "valor_hora": 6643.64,
+          "nr": 0
+        },
+        {
+          "nro": 30,
+          "categoria": "30 - Empleado B",
+          "basico": 1314499,
+          "valor_hora": 6918.42,
+          "nr": 0
+        },
+        {
+          "nro": 31,
+          "categoria": "31 - Líder A",
+          "basico": 1497447,
+          "valor_hora": 7881.3,
+          "nr": 0
+        },
+        {
+          "nro": 32,
+          "categoria": "32 - Líder B",
+          "basico": 1739734,
+          "valor_hora": 9156.49,
+          "nr": 0
+        },
+        {
+          "nro": 33,
+          "categoria": "33 - Líder de Mantenimiento",
+          "basico": 1408060,
+          "valor_hora": 7410.84,
+          "nr": 0
+        }
+      ],
+      "parametros": {
+        "nr_pct": 0,
+        "premio_concurrencia": 0.14,
+        "nocturno_hora": 736.33
+      }
+    },
+    {
+      "id": "comercio-2026-12",
+      "convenio": "comercio",
+      "periodo": "2026-12",
+      "fuente": {
+        "tipo": "paritaria homologada (Disp. 1424/2026)",
+        "url": "https://www.faecys.org.ar/",
+        "publicado": "2026-12-01",
+        "homologada": true
+      },
+      "categorias": [
+        {
+          "categoria": "Maestranza A",
+          "basico": 1278222,
+          "nr": 100000
+        },
+        {
+          "categoria": "Maestranza B",
+          "basico": 1281807,
+          "nr": 100000
+        },
+        {
+          "categoria": "Maestranza C",
+          "basico": 1294369,
+          "nr": 100000
+        },
+        {
+          "categoria": "Administrativo A",
+          "basico": 1291680,
+          "nr": 100000
+        },
+        {
+          "categoria": "Administrativo B",
+          "basico": 1297068,
+          "nr": 100000
+        },
+        {
+          "categoria": "Administrativo C",
+          "basico": 1302449,
+          "nr": 100000
+        },
+        {
+          "categoria": "Administrativo D",
+          "basico": 1318603,
+          "nr": 100000
+        },
+        {
+          "categoria": "Administrativo E",
+          "basico": 1332061,
+          "nr": 100000
+        },
+        {
+          "categoria": "Administrativo F",
+          "basico": 1351804,
+          "nr": 100000
+        },
+        {
+          "categoria": "Cajero A",
+          "basico": 1296165,
+          "nr": 100000
+        },
+        {
+          "categoria": "Cajero B",
+          "basico": 1302449,
+          "nr": 100000
+        },
+        {
+          "categoria": "Cajero C",
+          "basico": 1310526,
+          "nr": 100000
+        },
+        {
+          "categoria": "Auxiliar A",
+          "basico": 1296165,
+          "nr": 100000
+        },
+        {
+          "categoria": "Auxiliar B",
+          "basico": 1305139,
+          "nr": 100000
+        },
+        {
+          "categoria": "Auxiliar C",
+          "basico": 1334754,
+          "nr": 100000
+        },
+        {
+          "categoria": "Auxiliar Especializado A",
+          "basico": 1306938,
+          "nr": 100000
+        },
+        {
+          "categoria": "Auxiliar Especializado B",
+          "basico": 1322911,
+          "nr": 100000
+        },
+        {
+          "categoria": "Vendedor A",
+          "basico": 1296165,
+          "nr": 100000
+        },
+        {
+          "categoria": "Vendedor B",
+          "basico": 1323091,
+          "nr": 100000
+        },
+        {
+          "categoria": "Vendedor C",
+          "basico": 1332061,
+          "nr": 100000
+        },
+        {
+          "categoria": "Vendedor D",
+          "basico": 1351804,
+          "nr": 100000
+        },
+        {
+          "categoria": "Provincia de Buenos Aires",
+          "basico": 1280211,
+          "nr": 100000
+        }
+      ],
+      "parametros": {
+        "nr": 100000,
+        "antiguedad_pct": 0.01,
+        "presentismo_pct": 0.0833
+      }
+    },
+    {
+      "id": "uthgra-2026-12",
+      "convenio": "gastronomicos",
+      "periodo": "2026-12",
+      "fuente": {
+        "tipo": "escala sindical (UTHGRA)",
+        "url": "https://www.uthgra.org.ar/",
+        "publicado": "2026-10-01",
+        "homologada": true,
+        "nota": "Vigente desde 01/10/2026 (sin acuerdo nuevo al 26/11/2026). Verificar contra la escala publicada."
+      },
+      "categorias": [
+        {
+          "categoria": "Cat. 1 — nivel D",
+          "basico": 1070097
+        },
+        {
+          "categoria": "Cat. 1 — nivel C",
+          "basico": 1073354
+        },
+        {
+          "categoria": "Cat. 1 — nivel B",
+          "basico": 1077527
+        },
+        {
+          "categoria": "Cat. 1 — nivel A",
+          "basico": 1098556
+        },
+        {
+          "categoria": "Cat. 1 — nivel AA",
+          "basico": 1125581
+        },
+        {
+          "categoria": "Cat. 2 — nivel D",
+          "basico": 1090225
+        },
+        {
+          "categoria": "Cat. 2 — nivel C",
+          "basico": 1093672
+        },
+        {
+          "categoria": "Cat. 2 — nivel B",
+          "basico": 1100245
+        },
+        {
+          "categoria": "Cat. 2 — nivel A",
+          "basico": 1109651
+        },
+        {
+          "categoria": "Cat. 2 — nivel AA",
+          "basico": 1134100
+        },
+        {
+          "categoria": "Cat. 3 — nivel D",
+          "basico": 1113822
+        },
+        {
+          "categoria": "Cat. 3 — nivel C",
+          "basico": 1116818
+        },
+        {
+          "categoria": "Cat. 3 — nivel B",
+          "basico": 1121193
+        },
+        {
+          "categoria": "Cat. 3 — nivel A",
+          "basico": 1130149
+        },
+        {
+          "categoria": "Cat. 3 — nivel AA",
+          "basico": 1148305
+        },
+        {
+          "categoria": "Cat. 4 — nivel D",
+          "basico": 1153273
+        },
+        {
+          "categoria": "Cat. 4 — nivel C",
+          "basico": 1171223
+        },
+        {
+          "categoria": "Cat. 4 — nivel B",
+          "basico": 1191041
+        },
+        {
+          "categoria": "Cat. 4 — nivel A",
+          "basico": 1234831
+        },
+        {
+          "categoria": "Cat. 4 — nivel AA",
+          "basico": 1324000
+        },
+        {
+          "categoria": "Cat. 5 — nivel D",
+          "basico": 1326770
+        },
+        {
+          "categoria": "Cat. 5 — nivel C",
+          "basico": 1341618
+        },
+        {
+          "categoria": "Cat. 5 — nivel B",
+          "basico": 1380275
+        },
+        {
+          "categoria": "Cat. 5 — nivel A",
+          "basico": 1466965
+        },
+        {
+          "categoria": "Cat. 5 — nivel AA",
+          "basico": 1600000
+        },
+        {
+          "categoria": "Cat. 6 — nivel D",
+          "basico": 1400000
+        },
+        {
+          "categoria": "Cat. 6 — nivel C",
+          "basico": 1450000
+        },
+        {
+          "categoria": "Cat. 6 — nivel B",
+          "basico": 1544808
+        },
+        {
+          "categoria": "Cat. 6 — nivel A",
+          "basico": 1602000
+        },
+        {
+          "categoria": "Cat. 6 — nivel AA",
+          "basico": 1750000
+        },
+        {
+          "categoria": "Cat. 7 — nivel D",
+          "basico": 1750000
+        },
+        {
+          "categoria": "Cat. 7 — nivel C",
+          "basico": 1800000
+        },
+        {
+          "categoria": "Cat. 7 — nivel B",
+          "basico": 1850000
+        },
+        {
+          "categoria": "Cat. 7 — nivel A",
+          "basico": 1900000
+        },
+        {
+          "categoria": "Cat. 7 — nivel AA",
+          "basico": 2128704
+        }
+      ],
+      "parametros": {
+        "antiguedad_pct": 0.01
+      }
+    },
+    {
+      "id": "uocra-2026-12",
+      "convenio": "construccion",
+      "periodo": "2026-12",
+      "fuente": {
+        "tipo": "escala sindical (UOCRA)",
+        "url": "https://www.construir.org.ar/",
+        "publicado": "2026-09-21",
+        "homologada": true,
+        "nota": "Acuerdo 21/09/2026 (1,9% sep + 1,8% oct + 1,7% nov). Sin escala de diciembre publicada: se repite noviembre."
+      },
+      "categorias": [
+        {
+          "categoria": "Ayudante — Zona A",
+          "basico": 5696,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Medio Oficial — Zona A",
+          "basico": 6188,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Oficial — Zona A",
+          "basico": 6697,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Oficial Especializado — Zona A",
+          "basico": 7828,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Sereno — Zona A",
+          "basico": 1034783,
+          "unidad": "mes"
+        },
+        {
+          "categoria": "Ayudante — Zona B",
+          "basico": 6351,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Medio Oficial — Zona B",
+          "basico": 6860,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Oficial — Zona B",
+          "basico": 7437,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Oficial Especializado — Zona B",
+          "basico": 8689,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Sereno — Zona B",
+          "basico": 1152793,
+          "unidad": "mes"
+        },
+        {
+          "categoria": "Ayudante — Zona C (Sta. Cruz)",
+          "basico": 10557,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Medio Oficial — Zona C (Sta. Cruz)",
+          "basico": 10873,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Oficial — Zona C (Sta. Cruz)",
+          "basico": 11267,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Oficial Especializado — Zona C (Sta. Cruz)",
+          "basico": 12018,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Sereno — Zona C (Sta. Cruz)",
+          "basico": 1729932,
+          "unidad": "mes"
+        },
+        {
+          "categoria": "Ayudante — Zona C Austral (TdF)",
+          "basico": 11392,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Medio Oficial — Zona C Austral (TdF)",
+          "basico": 12377,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Oficial — Zona C Austral (TdF)",
+          "basico": 13393,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Oficial Especializado — Zona C Austral (TdF)",
+          "basico": 15657,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Sereno — Zona C Austral (TdF)",
+          "basico": 2069565,
+          "unidad": "mes"
+        }
+      ],
+      "parametros": {
+        "presentismo_pct": 0.2
+      }
+    },
+    {
+      "id": "casas-particulares-2026-12",
+      "convenio": "casas particulares",
+      "periodo": "2026-12",
+      "fuente": {
+        "tipo": "Resolución CNTCP 6/2026 y 7/2026",
+        "url": "https://www.argentina.gob.ar/trabajo/casas-particulares",
+        "publicado": "2026-09-18",
+        "homologada": true,
+        "nota": "Valor hora y mínimo mensual de 48 hs. La antigüedad del 1% se computa desde el 1/9/2020."
+      },
+      "categorias": [
+        {
+          "categoria": "Supervisor/a — con retiro",
+          "basico": 5002.21,
+          "mensual": 624013.75,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Supervisor/a — sin retiro",
+          "basico": 5424.5,
+          "mensual": 688207.61,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Personal para tareas específicas — con retiro",
+          "basico": 4770.72,
+          "mensual": 584026.01,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Personal para tareas específicas — sin retiro",
+          "basico": 5175.33,
+          "mensual": 643289.43,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Caseros — sin retiro",
+          "basico": 4518.27,
+          "mensual": 571280.64,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Asistencia y cuidado de personas — con retiro",
+          "basico": 4518.27,
+          "mensual": 571280.64,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Asistencia y cuidado de personas — sin retiro",
+          "basico": 4997.36,
+          "mensual": 629727.77,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Personal para tareas generales — con retiro",
+          "basico": 4237.25,
+          "mensual": 519825.6,
+          "unidad": "hora"
+        },
+        {
+          "categoria": "Personal para tareas generales — sin retiro",
+          "basico": 4518.27,
+          "mensual": 571280.64,
+          "unidad": "hora"
+        }
+      ],
+      "parametros": {
+        "antiguedad_pct": 0.01,
+        "semanas_mes": 4
+      }
+    }
+  ],
+  "aportesCasas": {
+    "desde": "2026-11",
+    "os": 25694.55,
+    "sipa": 2128.79,
+    "art": {
+      "a": 8138.91,
+      "b": 11840.02,
+      "c": 17201.29
+    },
+    "osTramo": {
+      "a": 2084.85,
+      "b": 3863.3,
+      "c": 25694.55
+    },
+    "sipaTramo": {
+      "a": 729.9,
+      "b": 1459.48,
+      "c": 2128.79
+    },
+    "fuente": {
+      "tipo": "ARCA — tabla de aportes casas particulares",
+      "url": "https://calcular.ar/aportes-empleada-domestica",
+      "homologada": true
+    }
+  }
+}

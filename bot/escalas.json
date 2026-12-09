@@ -1,0 +1,30 @@
+{
+  "_comentario": "Fuentes que revisa el bot una vez por día. Agregá o quitá filas según los convenios que liquidás. 'convenio' es la clave que después usa el liquidador en el índice.",
+  "fuentes": [
+    {
+      "convenio": "servicios rapidos",
+      "nombre": "Servicios Rápidos 329/2000 (fast food)",
+      "url": "https://www.asistentelaboralargentino.com/escalas/servicios-rapidos-329-2000.html"
+    },
+    {
+      "convenio": "comercio",
+      "nombre": "Empleados de Comercio 130/75",
+      "url": "https://www.asistentelaboralargentino.com/escalas/empleados-de-comercio-130-75.html"
+    },
+    {
+      "convenio": "gastronomicos",
+      "nombre": "Gastronómicos UTHGRA 389/04",
+      "url": "https://www.asistentelaboralargentino.com/escalas/gastronomicos-uthgra-389-04.html"
+    },
+    {
+      "convenio": "construccion",
+      "nombre": "Construcción UOCRA 76/75",
+      "url": "https://www.asistentelaboralargentino.com/escalas/construccion-76-75.html"
+    },
+    {
+      "convenio": "casas particulares",
+      "nombre": "Casas Particulares Ley 26.844",
+      "url": "https://www.asistentelaboralargentino.com/escalas/trabajadoras-de-casas-particulares-ley-26-844-ley-26844-casas-particulares.html"
+    }
+  ]
+}
