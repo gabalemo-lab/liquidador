@@ -1,0 +1,146 @@
+name: Aviso de escalas nuevas
+
+# Revisa a diario las fuentes de los 5 convenios. Si encuentra una escala nueva:
+#   1) abre (o actualiza) un issue "🚨 Escala nueva" con el detalle,
+#   2) publica el índice actualizado en escalas/_index.json,
+#   3) guarda la foto nueva en bot/estado.json.
+# NUNCA toca index.html: la app solo muestra el aviso y vos aprobás cada importe.
+
+on:
+  schedule:
+    # 12:15 UTC = 09:15 en Argentina (a las 9 de la mañana ya está todo publicado)
+    - cron: '15 12 * * *'
+  workflow_dispatch: {}   # botón "Run workflow" para probar a mano
+
+permissions:
+  contents: write         # para commitear escalas/_index.json y bot/estado.json
+  issues: write           # para abrir el issue de aviso
+
+concurrency:
+  group: escalas
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@v4
+
+      - name: Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # El bot es Node puro (fetch nativo): no hace falta npm install.
+      # Si algun dia falla una fuente, el step NO rompe el workflow: abajo se avisa igual.
+      - name: Revisar las fuentes de escalas
+        id: bot
+        run: |
+          set +e
+          node bot/actualizar-escalas.js --json > /tmp/salida.json 2> /tmp/error.txt
+          echo "codigo=$?" >> "$GITHUB_OUTPUT"
+          cat /tmp/salida.json
+          if [ -s /tmp/error.txt ]; then echo "--- stderr ---"; cat /tmp/error.txt; fi
+          node -e '
+            const fs = require("fs");
+            let s = {};
+            try { s = JSON.parse(fs.readFileSync("/tmp/salida.json", "utf8")); } catch (e) {}
+            const n = (s.novedades || []).length;
+            const p = (s.problemas || []).length;
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `novedades=${n}\nproblemas=${p}\n`);
+            // resumen legible en la pantalla del workflow
+            const l = [];
+            l.push(`## Revisión de escalas — ${new Date().toLocaleString("es-AR", { timeZone: "America/Argentina/Buenos_Aires" })}`);
+            l.push("");
+            if (!n && !p) l.push("✅ Sin novedades: las 5 escalas cargadas son las últimas publicadas.");
+            (s.novedades || []).forEach(x => l.push(`- 🚨 **${x.nombre}** — ${x.categoria}: $ ${Number(x.importe).toLocaleString("es-AR")} (vigente ${x.periodo})${x.variacion ? ` · ${(x.variacion*100).toFixed(1)} %` : ""}`));
+            (s.problemas || []).forEach(x => l.push(`- ⚠️ **${x.convenio}**: ${x.error}`));
+            fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, l.join("\n") + "\n");
+          '
+
+      - name: Publicar índice y estado
+        run: |
+          set -e
+          git config user.name  "bot-escalas"
+          git config user.email "bot-escalas@users.noreply.github.com"
+          git add escalas/_index.json bot/estado.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Sin cambios para commitear."
+          else
+            git commit -m "escalas: revisión automática $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      # ---------- AVISO ----------
+      - name: Abrir / actualizar el issue de aviso
+        if: steps.bot.outputs.novedades != '0' || steps.bot.outputs.problemas != '0'
+        uses: actions/github-script@v7
+        env:
+          SALIDA: /tmp/salida.json
+        with:
+          script: |
+            const fs = require('fs');
+            const s = JSON.parse(fs.readFileSync(process.env.SALIDA, 'utf8') || '{}');
+            const titulo = '🚨 Escala nueva detectada — revisar antes de liquidar';
+
+            const filas = (s.novedades || []).map(n =>
+              `| ${n.nombre} | ${n.categoria} | $ ${Number(n.importe).toLocaleString('es-AR')} | ${n.periodo} | ` +
+              `${n.variacion != null ? (n.variacion * 100).toFixed(1) + ' %' : '—'} |`);
+            const problemas = (s.problemas || []).map(p => `- ⚠️ **${p.convenio}**: ${p.error}`);
+
+            const cuerpo = [
+              `Revisión del ${new Date().toLocaleString('es-AR', { timeZone: 'America/Argentina/Buenos_Aires' })}.`,
+              '',
+              s.novedades && s.novedades.length
+                ? ['### Escalas nuevas', '', '| Convenio | Categoría leída | Importe | Vigente desde | Variación |', '|---|---|---|---|---|', ...filas].join('\n')
+                : '### Sin escalas nuevas (el aviso es por un problema de lectura)',
+              '',
+              problemas.length ? ['### Problemas', '', ...problemas].join('\n') : '',
+              '',
+              '### Qué hacer ahora',
+              '1. Abrir el PDF / la resolución oficial del convenio y comparar los importes.',
+              '2. Si coincide, abrir el liquidador → **🔄 Actualización automática** → *Buscar actualizaciones* → **Revisar** → **Aplicar**.',
+              '3. Si NO coincide, **Descartar**: el bot no aplica nada por su cuenta.',
+              '',
+              `Fuente leída automáticamente (no es la fuente legal): ${(s.novedades || []).map(n => n.url).filter(Boolean).join(' · ') || '—'}`
+            ].filter(Boolean).join('\n');
+
+            // ¿Ya hay un issue abierto con este título? Se comenta ahí en vez de abrir otro.
+            const abiertos = await github.rest.issues.listForRepo({
+              owner: context.repo.owner, repo: context.repo.repo,
+              state: 'open', labels: 'escalas'
+            });
+            const previo = abiertos.data.find(i => i.title === titulo);
+            if (previo) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner, repo: context.repo.repo,
+                issue_number: previo.number, body: cuerpo
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner, repo: context.repo.repo,
+                title: titulo, body: cuerpo, labels: ['escalas']
+              });
+            }
+
+      # Si no hay nada, cierra el issue abierto (todo al día) y deja un comentario de cierre.
+      - name: Cerrar el issue si ya no hay novedades
+        if: steps.bot.outputs.novedades == '0' && steps.bot.outputs.problemas == '0'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const abiertos = await github.rest.issues.listForRepo({
+              owner: context.repo.owner, repo: context.repo.repo, state: 'open', labels: 'escalas'
+            });
+            for (const i of abiertos.data) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner, repo: context.repo.repo,
+                issue_number: i.number,
+                body: '✅ Revisión de hoy sin novedades: las escalas del índice coinciden con lo publicado. Cierro el aviso.'
+              });
+              await github.rest.issues.update({
+                owner: context.repo.owner, repo: context.repo.repo,
+                issue_number: i.number, state: 'closed'
+              });
+            }
