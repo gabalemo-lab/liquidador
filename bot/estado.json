@@ -3,36 +3,36 @@
     "periodo": "2026-11",
     "importe": 2001233,
     "categoria": "Maestro Pastelero: elaboración/dirección tortas, confituras, postres, masas, cremas",
-    "leido": "2026-12-10T02:55:31.928Z"
+    "leido": "2026-12-11T05:48:48.397Z"
   },
   "comercio": {
     "periodo": "2026-12",
     "importe": 1278222,
     "categoria": "Maestranza A",
-    "leido": "2026-12-10T02:55:32.155Z"
+    "leido": "2026-12-11T05:48:48.995Z"
   },
   "gastronomicos": {
     "periodo": "2026-10",
     "importe": 1070097,
     "categoria": "Cat. 1 - D",
-    "leido": "2026-12-10T02:55:32.670Z"
+    "leido": "2026-12-11T05:48:49.227Z"
   },
   "construccion": {
     "periodo": "2026-11",
     "importe": 1502976,
     "categoria": "Oficial Especializado - Zona A (convenio 76/75)",
-    "leido": "2026-12-10T02:55:32.881Z"
+    "leido": "2026-12-11T05:48:49.463Z"
   },
   "casas particulares": {
     "periodo": "2026-12",
     "importe": 624013.75,
     "categoria": "referencia",
-    "leido": "2026-12-10T02:55:33.102Z"
+    "leido": "2026-12-11T05:48:49.700Z"
   },
   "aportes casas particulares": {
     "periodo": "2026-11",
     "importe": 25694.55,
     "categoria": "obra social 16 hs",
-    "leido": "2026-12-10T02:55:33.310Z"
+    "leido": "2026-12-11T05:48:50.456Z"
   }
 }
